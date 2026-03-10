@@ -1,0 +1,28 @@
+  .half-panel {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      padding: 3rem 2rem;
+      flex-wrap: wrap;
+      background-color: @bg-light;
+    }
+
+    .half-panel .text, .half-panel .image {
+      flex: 1;
+      min-width: 280px;
+      color: @content-text;
+    }
+
+    .half-panel img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      max-height: 400px;
+      object-fit: cover;
+    }
+
+    .half-panel h2 {
+      margin-bottom: 1rem;
+      font-size: 2rem;
+      color: @primary-text;
+    }
